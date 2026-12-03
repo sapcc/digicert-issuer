@@ -1,6 +1,6 @@
 module github.com/sapcc/digicert-issuer
 
-go 1.27.0
+go 1.27
 
 require (
 	github.com/cert-manager/cert-manager v1.21.3
