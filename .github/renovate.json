@@ -3,7 +3,8 @@
   "extends": [
     "config:recommended",
     "default:pinDigestsDisabled",
-    "mergeConfidence:all-badges"
+    "mergeConfidence:all-badges",
+    "helpers:pinGitHubActionDigests"
   ],
   "dependencyDashboardOSVVulnerabilitySummary": "all",
   "osvVulnerabilityAlerts": true,
